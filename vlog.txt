@@ -1,0 +1,400 @@
+03:12:28 #133569 run 46345261430.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:12:28 #133588 run 46345301601.1: 3s  Tphases=pr=0 refs=2 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:12:28 #133576 run 46345493763.1: 3s  Tphases=pr=0 refs=2 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:12:28 #133581 run 46345446873.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:12:29 #133315 run 46344634628.1: 16s  Tphases=pr=0 refs=15 decide=15 lint=15 end=16exit 0 REJECTED
+without a comment
+03:12:29 #133592 run 46345311965.1: 3s  Tphases=pr=0 refs=2 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:12:29 #133573 run 46345439291.1: 4s  Tphases=pr=0 refs=4 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+03:12:29 #133593 run 46345455741.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:12:30 #133521 run 46345353444.1: 12s  Tphases=pr=0 refs=12 decide=12 lint=12 end=12exit 0 REJECTED
+without a comment
+03:12:33 #85788 run b85788-b361c725872b.3: 4s  Tphases=pr=0 refs=3 decide=3 lint=3 end=4exit 0 
+03:12:35 #85850 run b85850-b634b57896ba.3: 6s  Tphases=pr=0 refs=5 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+03:12:35 #78875 run b78875-747c9c183b26.3: 8s  Tphases=pr=0 refs=8 decide=8 lint=8 end=8exit 0 REJECTED
+without a comment
+03:12:40 #86075 run b86075-e1a36bc6bab4.3: 10s  Tphases=pr=0 refs=10 decide=10 lint=10 end=10exit 0 REJECTED
+without a comment
+03:12:41 #86140 run b86140-a158395604db.3: 11s  Tphases=pr=0 refs=10 decide=10 lint=10 end=11exit 0 
+03:12:41 run 46345353471.1 (Erdos1052.erdos_1052.R2.H2.R1.H3.R3.H2.R1.H2.R3.H1): no artifact after 3 tries, left to the batch checker
+03:12:41 #86362 run b86362-659c387bbbd6.3: 11s  Tphases=pr=0 refs=11 decide=11 lint=11 end=11exit 0 REJECTED
+without a comment
+03:12:44 #133607 run 46345558208.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:12:45 #133606 run 46345559030.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:12:45 #133393 run 46345533177.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:12:47 #133622 run 46345552298.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:12:49 #133625 run 46345547261.1: 2s  Tphases=pr=0 refs=1 decide=1 lint=1 end=2exit 0 
+03:12:55 #133635 run 46345577215.1: 4s  Tphases=pr=0 refs=3 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+03:12:59 #133652 run 46345572231.1: 3s  Tphases=pr=0 refs=2 decide=2 lint=2 end=3exit 0 
+03:14:09 #84848 run b84848-37660ee6a172.3: 101s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=3 lint=3 premerge=3 merged=100 end=101exit 0 merged by git
+03:14:09 #76637 run b76637-ad397ef62097.3: 102s  Tphases=pr=0 refs=8 decide=8 lintprep=9 indexed=9 lint=9 premerge=9 end=102exit 0 already on main
+03:14:09 #86803 run 46345285760.1: 92s  Tphases=pr=0 refs=1 decide=2 lintprep=3 indexed=3 lint=3 premerge=3 merged=91 end=92exit 0 merged by git
+03:14:09 #81964 run b81964-3b1f3b6122d2.3: 101s  Tphases=pr=0 refs=3 decide=3 lintprep=4 indexed=5 lint=5 premerge=5 merged=100 end=101exit 0 merged by git
+03:14:09 #86838 run 46345320589.1: 83s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=3 lint=3 premerge=3 merged=82 end=83exit 0 merged by git
+03:14:10 #86149 run b86149-aa82f3875787.3: 100s  Tphases=pr=0 refs=3 decide=3 lintprep=4 indexed=5 lint=5 premerge=5 merged=98 end=100exit 0 merged by git
+03:14:10 #86699 run 46345176282.1: 96s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=4 lint=4 premerge=4 merged=93 end=95exit 0 merged by git
+03:14:10 #86632 run 46345460437.1: 70s  Tphases=pr=0 refs=4 decide=4 lintprep=5 indexed=5 lint=5 premerge=5 merged=68 end=70exit 0 merged by git
+03:14:10 #79669 run b79669-a0e1c68bf18c.3: 102s  Tphases=pr=0 refs=13 decide=13 lintprep=14 indexed=14 lint=14 premerge=14 merged=100 end=102exit 0 merged by git
+03:14:10 #82508 run b82508-5181251a3e48.3: 102s  Tphases=pr=0 refs=3 decide=3 lintprep=4 indexed=4 lint=4 premerge=4 merged=100 end=102exit 0 merged by git
+03:14:11 #85707 run b85707-9adcbe7287f4.3: 102s  Tphases=pr=0 refs=4 decide=5 lintprep=6 indexed=6 lint=6 premerge=6 merged=100 end=102exit 0 merged by git
+03:14:11 #81269 run b81269-d3d55d1ce8fe.3: 103s  Tphases=pr=0 refs=4 decide=4 lintprep=5 indexed=5 lint=5 premerge=5 merged=100 end=102exit 0 merged by git
+03:14:11 #78401 run b78401-e36e2af0a820.3: 104s group commit: 15 merges fetch=15.179078457s build=2.003682661s push=11.085843684s builder=index slot=15 requests=16 Tphases=pr=0 refs=3 decide=3 lintprep=4 indexed=4 lint=4 premerge=4 merged=101 end=104exit 0 merged by git
+03:14:11 #86925 run b86925-a3fd0c0d9e9d.3: 95s  Tphases=pr=0 refs=3 decide=3 lintprep=4 indexed=5 lint=5 premerge=5 merged=92 end=95exit 0 merged by git
+03:14:11 #86984 run b86984-f332e3839017.3: 83s  Tphases=pr=0 refs=11 decide=12 lintprep=12 indexed=13 lint=13 premerge=13 merged=80 end=83exit 0 merged by git
+03:14:13 #86517 run 46345141657.1: 102s  Tphases=pr=0 refs=2 decide=2 lintprep=4 indexed=4 lint=4 premerge=4 merged=97 end=102exit 0 merged by git
+03:14:13 #133643 run 46345619006.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:14:14 #133667 run 46345692133.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:14:14 #76236 run 46345592002.1: 4s  Tphases=pr=0 refs=4 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+03:14:14 #133639 run 46345585200.1: 3s  Tphases=pr=0 refs=2 decide=2 lint=2 end=3exit 0 
+03:14:14 #133680 run 46345637584.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:14:14 #133596 run 46345675713.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:14:15 #133671 run 46345632379.1: 3s  Tphases=pr=0 refs=2 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:14:15 #133675 run 46345672983.1: 3s  Tphases=pr=0 refs=2 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:14:15 #133741 run 46345680315.1: 2s  Tphases=pr=0 refs=1 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:14:15 #133584 run 46345613445.1: 4s  Tphases=pr=0 refs=4 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+03:14:15 #133738 run 46345684108.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:14:15 #133687 run 46345678875.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:14:15 #133700 run 46345696628.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:14:15 #133711 run 46345603877.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:14:16 #133682 run 46345693546.1: 4s  Tphases=pr=0 refs=4 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+03:14:17 #88613 run b88613-96c868a7c2e5.3: 0s  Tphases=pr=0 end=0exit 0 
+03:14:20 #133750 run 46345713573.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:14:20 #89712 run b89712-14a9368e7660.3: 3s  Tphases=pr=0 refs=2 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:14:20 #88645 run b88645-abe102cb2352.3: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:14:27 #133601 run 46345721722.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+03:14:27 #133684 run 46345740926.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+03:14:27 #133608 run 46345744825.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+03:14:27 #133697 run 46345727207.1: 2s  Tphases=pr=0 refs=1 decide=1 lint=1 end=2exit 0 
+03:14:31 #133694 run 46345736525.1: 6s  Tphases=pr=0 refs=6 decide=6 lint=6 end=6exit 0 REJECTED
+without a comment
+03:14:38 #133729 run 46345773337.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+03:14:39 #133725 run 46345761161.1: 2s  Tphases=pr=0 refs=1 decide=1 lint=1 end=2exit 0 
+03:14:42 #133775 run 46345764392.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:15:57 #84431 run 46345515022.1: 89s  Tphases=pr=0 refs=1 decide=1 lintprep=3 indexed=3 lint=3 premerge=3 merged=88 end=89exit 0 merged by git
+03:15:57 #89265 run b89265-3bbea3ef480b.3: 100s  Tphases=pr=0 refs=3 decide=3 lintprep=4 indexed=4 lint=5 premerge=5 merged=99 end=100exit 0 merged by git
+03:15:57 #87103 run 46345391128.1: 100s  Tphases=pr=0 refs=2 decide=2 lintprep=4 indexed=5 lint=5 premerge=5 merged=99 end=100exit 0 merged by git
+03:15:57 #87591 run 46345581584.1: 90s  Tphases=pr=0 refs=3 decide=3 lintprep=4 indexed=4 lint=4 premerge=4 merged=88 end=89exit 0 merged by git
+03:15:58 #89672 run b89672-fc1dcb37417d.3: 101s  Tphases=pr=0 refs=10 decide=10 lintprep=11 indexed=11 lint=11 premerge=11 merged=99 end=101exit 0 merged by git
+03:15:58 #87236 run 46345456368.1: 101s  Tphases=pr=0 refs=2 decide=2 lintprep=4 indexed=4 lint=5 premerge=5 merged=99 end=101exit 0 merged by git
+03:15:58 #89945 run b89945-cdc6a73f2404.3: 100s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=4 lint=4 premerge=4 merged=98 end=100exit 0 merged by git
+03:15:58 #88862 run b88862-5e295e397a2e.3: 101s  Tphases=pr=0 refs=3 decide=3 lintprep=4 indexed=5 lint=5 premerge=5 merged=99 end=101exit 0 merged by git
+03:15:58 #87958 run b87958-affe33783b22.3: 101s  Tphases=pr=0 refs=4 decide=4 lintprep=5 indexed=6 lint=6 premerge=6 merged=99 end=101exit 0 merged by git
+03:15:58 #87163 run 46345225391.1: 101s  Tphases=pr=0 refs=2 decide=2 lintprep=4 indexed=4 lint=5 premerge=5 merged=99 end=101exit 0 merged by git
+03:15:58 #88624 run b88624-e6b34aa3d05f.3: 101s group commit: 15 merges fetch=5.095178774s build=2.049411830s push=11.291978365s builder=index slot=11 requests=15 Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=4 lint=4 premerge=4 merged=99 end=101exit 0 merged by git
+03:15:58 #83054 run b83054-1826d8ac8bd2.3: 102s  Tphases=pr=0 refs=5 decide=5 lintprep=6 indexed=7 lint=7 premerge=7 merged=100 end=102exit 0 merged by git
+03:16:01 #133546 run 46345841897.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:16:01 #133709 run 46345781889.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:16:02 #133717 run 46345823224.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:16:02 #133715 run 46345819340.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:16:02 #133662 run 46345844904.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:16:02 #133712 run 46345816406.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:16:02 #133661 run 46345840864.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:16:02 #133504 run 46345782923.1: 4s  Tphases=pr=0 refs=3 decide=3 lint=3 end=4exit 0 
+03:16:02 #133647 run 46345842409.1: 3s  Tphases=pr=1 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:16:02 #133673 run 46345900144.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:16:02 #133649 run 46345869796.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:16:05 #133733 run 46345879651.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+03:16:05 #133739 run 46345831200.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+03:16:06 #133754 run 46345886050.1: 2s  Tphases=pr=0 refs=1 decide=1 lint=1 end=2exit 0 REJECTED
+without a comment
+03:16:06 #133731 run 46345828596.1: 2s  Tphases=pr=0 refs=1 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:16:06 #133763 run 46345881717.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:16:06 #133721 run 46345792267.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:16:06 #133755 run 46345904192.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:16:06 #133743 run 46345851242.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:16:07 #133744 run 46345900801.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:16:07 #133742 run 46345814746.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:16:07 #133651 run 46345836303.1: 8s  Tphases=pr=0 refs=8 decide=8 lint=8 end=8exit 0 REJECTED
+without a comment
+03:16:12 #133832 run 46345919480.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:16:12 #133749 run 46345904798.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:16:12 #133565 run 46345917642.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:16:12 #133698 run 46345912794.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:16:12 #133770 run 46345939565.1: 2s  Tphases=pr=0 refs=1 decide=1 lint=1 end=2exit 0 
+03:16:12 #133769 run 46345866743.1: 5s  Tphases=pr=0 refs=5 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+03:16:15 #133757 run 46345933566.1: 5s  Tphases=pr=0 refs=5 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+03:16:15 #133823 run 46345898817.1: 8s  Tphases=pr=0 refs=8 decide=8 lint=8 end=8exit 0 REJECTED
+without a comment
+03:16:20 #133724 run 46345820631.1: 17s  Tphases=pr=0 refs=16 decide=17 lint=17 end=17exit 0 
+03:16:25 #133764 run 46345952673.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+03:16:26 #133779 run 46345950836.1: 2s  Tphases=pr=0 refs=1 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:16:29 #133791 run 46345962446.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 
+03:16:30 #85943 run b85943-d0ff98be671c.3: 14s  Tphases=pr=0 refs=14 decide=14 lint=14 end=14exit 0 REJECTED
+without a comment
+03:16:39 #133797 run 46345983528.1: 2s  Tphases=pr=0 refs=1 decide=1 lint=1 end=2exit 0 
+03:16:39 #133778 run 46345982708.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:16:41 #133804 run 46345981203.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+03:17:48 #87163 run b87163-49e296a50523.3: 212s group commit: 12 merges fetch=7.871423830s build=1.747005010s push=12.209928240s builder=index slot=6 requests=13 Tphases=pr=0 refs=3 decide=3 lintprep=5 indexed=6 lint=6 premerge=6 end=212exit 0 already on main
+03:17:48 #93236 run 46345321735.1: 181s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=3 lint=3 premerge=3 merged=180 end=181exit 0 merged by git
+03:17:49 #87289 run 46345571878.1: 102s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=3 lint=3 premerge=3 merged=100 end=102exit 0 merged by git
+03:17:49 #87921 run 46345771709.1: 82s  Tphases=pr=0 refs=1 decide=1 lintprep=2 indexed=2 lint=3 premerge=3 merged=81 end=82exit 0 merged by git
+03:17:49 #93218 run 46345186415.1: 182s  Tphases=pr=0 refs=14 decide=14 lintprep=15 indexed=15 lint=15 premerge=15 merged=180 end=182exit 0 merged by git
+03:17:49 #91809 run b91809-7d515b9483e3.3: 69s  Tphases=pr=0 refs=3 decide=3 lintprep=3 indexed=4 lint=4 premerge=4 merged=68 end=69exit 0 merged by git
+03:17:49 #87893 run 46345739382.1: 96s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=3 lint=3 premerge=4 merged=94 end=96exit 0 merged by git
+03:17:49 #88275 run 46345808975.1: 95s  Tphases=pr=0 refs=3 decide=3 lintprep=4 indexed=4 lint=4 premerge=4 merged=94 end=95exit 0 merged by git
+03:17:49 #89849 run b89849-92a745bba99f.3: 96s  Tphases=pr=0 refs=5 decide=5 lintprep=6 indexed=6 lint=6 premerge=6 merged=95 end=96exit 0 merged by git
+03:17:50 #87315 run 46345585171.1: 103s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=3 lint=3 premerge=3 merged=100 end=103exit 0 merged by git
+03:17:51 #87808 run 46345726445.1: 98s  Tphases=pr=0 refs=3 decide=3 lintprep=4 indexed=4 lint=4 premerge=4 merged=95 end=98exit 0 merged by git
+03:17:51 #91837 run b91837-614b8e2e3f13.3: 198s  Tphases=pr=0 refs=1 decide=1 lintprep=2 indexed=2 lint=3 premerge=3 merged=194 end=198exit 0 merged by git
+03:17:51 #88224 run 46345714953.1: 98s  Tphases=pr=0 refs=3 decide=3 lintprep=4 indexed=4 lint=4 premerge=4 merged=95 end=98exit 0 merged by git
+03:17:51 #92192 run b92192-7c340c7f36a4.3: 69s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=3 lint=3 premerge=3 merged=66 end=69exit 0 merged by git
+03:17:51 #87609 run 46345693587.1: 101s  Tphases=pr=0 refs=1 decide=1 lintprep=3 indexed=3 lint=3 premerge=3 merged=97 end=101exit 0 merged by git
+03:17:51 #87627 run b87627-94fe5f1bbeca.3: 99s  Tphases=pr=0 refs=4 decide=4 lintprep=5 indexed=5 lint=5 premerge=5 merged=96 end=99exit 0 merged by git
+03:17:53 #133796 run 46346025929.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:17:53 #133624 run 46346067084.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:17:53 #133807 run 46346031340.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:17:53 #133583 run 46346022328.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:17:54 #133780 run 46346000989.1: 3s  Tphases=pr=0 refs=2 decide=2 lint=3 end=3exit 0 REJECTED
+without a comment
+03:17:54 #133812 run 46346089466.1: 3s  Tphases=pr=0 refs=2 decide=2 lint=2 end=3exit 0 
+03:17:54 #133805 run 46346036316.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:17:55 #133882 run 46346014565.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+03:17:55 #133819 run 46346030843.1: 3s  Tphases=pr=0 refs=2 decide=2 lint=2 end=3exit 0 REJECTED
+without a comment
+03:17:55 #133825 run 46346058927.1: 2s  Tphases=pr=0 refs=1 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:17:55 #133609 run 46346034839.1: 4s  Tphases=pr=0 refs=4 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+03:17:55 #133810 run 46346059232.1: 4s  Tphases=pr=0 refs=4 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+03:17:55 #133637 run 46346093111.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:17:56 #133831 run 46346045000.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:17:59 #133883 run 46346018760.1: 2s  Tphases=pr=0 refs=1 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:17:59 #133638 run 46346121068.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:18:07 #133857 run 46346085475.1: 15s  Tphases=pr=0 refs=14 decide=14 lint=14 end=15exit 0 
+03:18:07 #133907 run 46346060759.1: 10s  Tphases=pr=0 refs=10 decide=10 lint=10 end=10exit 0 REJECTED
+without a comment
+03:18:12 #133843 run 46346144041.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:18:12 #133618 run 46346145695.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:18:12 #133836 run 46346139686.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:18:15 #133865 run 46346131789.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:18:15 #133939 run 46346130233.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 
+03:18:24 #133851 run 46346159140.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+03:18:25 #133772 run 46346166860.1: 2s  Tphases=pr=0 refs=1 decide=1 lint=1 end=2exit 0 
+03:18:28 #133862 run 46346153284.1: 2s  Tphases=pr=0 refs=1 decide=1 lint=1 end=2exit 0 REJECTED
+without a comment
+03:18:29 #133877 run 46346164044.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:18:31 #133894 run 46346163227.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:18:32 #133947 run 46346166642.1: 2s  Tphases=pr=0 refs=1 decide=2 lint=2 end=2exit 0 
+03:18:34 #133950 run 46346166869.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:19:41 #93273 run b93273-36670ec5fe67.3: 102s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=3 lint=3 premerge=3 merged=101 end=102exit 0 merged by git
+03:19:41 #93339 run 46267559286.1: 99s  Tphases=pr=0 refs=1 decide=1 lintprep=2 indexed=3 lint=3 premerge=3 merged=98 end=99exit 0 merged by git
+03:19:41 #88327 run 46345845027.1: 104s  Tphases=pr=0 refs=1 decide=2 lintprep=3 indexed=3 lint=3 premerge=3 merged=103 end=104exit 0 merged by git
+03:19:41 #88256 run 46345884577.1: 105s  Tphases=pr=0 refs=2 decide=2 lintprep=4 indexed=4 lint=4 premerge=4 merged=104 end=105exit 0 merged by git
+03:19:41 #93286 run 46345301158.1: 101s  Tphases=pr=0 refs=4 decide=4 lintprep=5 indexed=5 lint=5 premerge=5 merged=100 end=101exit 0 merged by git
+03:19:41 #93251 run 46345311368.1: 103s  Tphases=pr=0 refs=4 decide=4 lintprep=5 indexed=5 lint=5 premerge=5 merged=102 end=103exit 0 merged by git
+03:19:41 #93269 run 46345270940.1: 102s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=3 lint=3 premerge=3 merged=101 end=102exit 0 merged by git
+03:19:41 #82346 run 46345918340.1: 105s  Tphases=pr=0 refs=3 decide=3 lintprep=4 indexed=4 lint=4 premerge=4 merged=104 end=105exit 0 merged by git
+03:19:43 #89566 run b89566-498a6bac3469.3: 106s  Tphases=pr=0 refs=3 decide=4 lintprep=5 indexed=5 lint=5 premerge=5 merged=104 end=106exit 0 merged by git
+03:19:44 #93297 run 46345238453.1: 104s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=3 lint=3 premerge=3 merged=100 end=104exit 0 merged by git
+03:19:44 #88121 run 46345864469.1: 108s group commit: 14 merges fetch=9.088253969s build=1.868011929s push=12.322754114s builder=index slot=6 requests=14 Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=4 lint=4 premerge=4 merged=104 end=108exit 0 merged by git
+03:19:45 #133881 run 46346205428.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:19:45 #133801 run 46346196391.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:19:45 #133834 run 46346269614.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:19:46 #133897 run 46346237668.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:19:46 #133893 run 46346200359.1: 3s  Tphases=pr=0 refs=2 decide=2 lint=2 end=3exit 0 
+03:19:48 #133833 run 46346269984.1: 6s  Tphases=pr=0 refs=5 decide=6 lint=6 end=6exit 0 REJECTED
+without a comment
+03:19:49 #133904 run 46346264466.1: 5s  Tphases=pr=0 refs=4 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+03:19:49 #133905 run 46346197407.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:19:50 #133911 run 46346263156.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:19:50 #133908 run 46346243694.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:19:51 #133912 run 46346290636.1: 4s  Tphases=pr=0 refs=3 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+03:19:51 #133919 run 46346294747.1: 4s  Tphases=pr=0 refs=4 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+03:19:52 #133935 run 46346269027.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+03:19:52 #133930 run 46346297772.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+03:19:54 #133928 run 46346226962.1: 5s  Tphases=pr=0 refs=4 decide=4 lint=4 end=5exit 0 
+03:19:55 #88624 run 46346314013.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:19:55 #133940 run 46346295069.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:19:55 #133938 run 46346325500.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:19:56 #133968 run 46346221319.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:19:56 #133945 run 46346292956.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:19:59 #133949 run 46346306621.1: 5s  Tphases=pr=0 refs=5 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+03:19:59 #134035 run 46346323058.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+03:19:59 #133970 run 46346217038.1: 4s  Tphases=pr=0 refs=4 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+03:20:00 #133996 run 46346265973.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:20:00 #133988 run 46346259530.1: 3s  Tphases=pr=0 refs=3 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:20:00 #133981 run 46346248941.1: 4s  Tphases=pr=0 refs=4 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+03:20:00 #133972 run 46346224953.1: 5s  Tphases=pr=0 refs=5 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+03:20:06 #86281 run b86281-c0c7e1d8f4a4.3: 6s  Tphases=pr=0 refs=5 decide=5 lint=5 end=6exit 0 
+03:20:13 #133966 run 46346339638.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:20:13 #133942 run 46346345579.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:20:14 #133969 run 46346355136.1: 3s  Tphases=pr=0 refs=2 decide=2 lint=2 end=3exit 0 
+03:20:15 #133967 run 46346347915.1: 4s  Tphases=pr=0 refs=4 decide=4 lint=4 end=4exit 0 REJECTED
+without a comment
+03:20:16 #133973 run 46346357589.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:20:17 #133844 run 46346349379.1: 6s  Tphases=pr=0 refs=6 decide=6 lint=6 end=6exit 0 REJECTED
+without a comment
+03:20:19 #133978 run 46346360372.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:20:19 #134047 run 46346351571.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:20:19 #134048 run 46346357455.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+03:20:20 #134050 run 46346358039.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:20:24 #133961 run 46346367645.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:20:24 #133837 run 46346387053.1: 2s  Tphases=pr=0 refs=1 decide=1 lint=1 end=2exit 0 
+03:20:46 #133887 run 46346398718.1: 3s  Tphases=pr=0 refs=2 decide=2 lint=2 end=3exit 0 
+03:20:57 #133995 run 46346407796.1: 10s  Tphases=pr=0 refs=8 decide=9 lint=9 end=10exit 0 
+03:21:04 #134006 run 46346427186.1: 5s  Tphases=pr=0 refs=5 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+03:21:05 #133980 run 46346433297.1: 7s  Tphases=pr=0 refs=6 decide=6 lint=6 end=7exit 0 
+03:21:08 #134022 run 46346429941.1: 3s  Tphases=pr=0 refs=2 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+03:21:09 #134058 run 46346391845.1: 3s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:21:11 #133937 run 46346451384.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:21:12 #133985 run 46346450171.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 
+03:21:14 #134002 run 46346449283.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:21:15 #134030 run 46346454965.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:21:15 #134016 run 46346447874.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+03:21:18 #134034 run 46346459902.1: 2s  Tphases=pr=0 refs=1 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:21:18 #76093 run 46346188841.1: 81s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=3 lint=3 premerge=3 merged=81 end=81exit 0 merged by git
+03:21:18 #93352 run 46267680292.1: 44s  Tphases=pr=0 refs=3 decide=3 lintprep=16 indexed=16 lint=16 premerge=16 merged=44 end=44exit 0 merged by git
+03:21:18 #93273 run 46345407212.1: 198s group commit: 8 merges fetch=1.997156813s build=1.142263961s push=4.370106894s builder=index slot=12 requests=10 Tphases=pr=0 refs=1 decide=1 lintprep=2 indexed=2 lint=2 premerge=2 end=198exit 0 already on main
+03:21:19 #93269 run b93269-d0c104a3980a.3: 202s  Tphases=pr=0 refs=10 decide=10 lintprep=11 indexed=11 lint=11 premerge=11 end=202exit 0 already on main
+03:21:19 #93350 run 46345770273.1: 164s  Tphases=pr=0 refs=2 decide=2 lintprep=2 indexed=3 lint=3 premerge=3 merged=163 end=164exit 0 merged by git
+03:21:19 #88820 run 46346158166.1: 54s  Tphases=pr=0 refs=2 decide=3 lintprep=4 indexed=4 lint=4 premerge=4 merged=53 end=54exit 0 merged by git
+03:21:19 #93351 run 46267539098.1: 46s  Tphases=pr=0 refs=3 decide=3 lintprep=16 indexed=16 lint=16 premerge=16 merged=45 end=46exit 0 merged by git
+03:21:19 #93344 run 46267550946.1: 166s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=3 lint=3 premerge=3 merged=165 end=166exit 0 merged by git
+03:21:19 #88359 run 46346215610.1: 57s  Tphases=pr=0 refs=2 decide=2 lintprep=3 indexed=3 lint=3 premerge=3 merged=56 end=57exit 0 merged by git
+03:21:19 #86042 run 46345995925.1: 78s  Tphases=pr=0 refs=8 decide=8 lintprep=22 indexed=22 lint=22 premerge=22 merged=77 end=78exit 0 merged by git
+03:21:19 #87258 run 46345969835.1: 78s  Tphases=pr=0 refs=8 decide=8 lintprep=9 indexed=10 lint=10 premerge=10 merged=77 end=78exit 0 merged by git
+03:21:19 #88694 run 46346197739.1: 57s  Tphases=pr=0 refs=1 decide=1 lintprep=3 indexed=3 lint=3 premerge=3 merged=56 end=57exit 0 merged by git
+03:21:19 #85066 run 46345989308.1: 185s  Tphases=pr=0 refs=1 decide=1 lintprep=14 indexed=14 lint=14 premerge=14 merged=184 end=185exit 0 merged by git
+03:21:22 #134081 run 46346453564.1: 6s  Tphases=pr=0 refs=5 decide=5 lint=5 end=6exit 0 
+03:21:25 #133933 run 46346474573.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+03:21:26 #134018 run 46346477245.1: 2s  Tphases=pr=0 refs=2 decide=2 lint=2 end=2exit 0 REJECTED
+without a comment
+03:21:27 #93366 run 46267571097.1: 1s  Tphases=pr=0 end=1exit 0 
+03:21:43 #131994 run 46346344975.1: 3s  Tphases=pr=0 refs=2 decide=2 lint=2 end=3exit 0 
+03:21:49 #133550 run 46345427850.1: 5s  Tphases=pr=0 refs=5 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+03:21:52 #133580 run 46345504536.1: 2s  Tphases=pr=0 refs=1 decide=2 lint=2 end=2exit 0 
+03:21:59 #133600 run 46345670340.1: 5s  Tphases=pr=0 refs=5 decide=5 lint=5 end=5exit 0 REJECTED
+without a comment
+03:22:06 #133623 run 46345514309.1: 9s  Tphases=pr=0 refs=8 decide=8 lint=8 end=9exit 0 
+03:22:08 #133657 run 46345825285.1: 8s  Tphases=pr=0 refs=8 decide=8 lint=8 end=8exit 0 REJECTED
+without a comment
+03:22:13 #133685 run 46345848821.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+03:22:13 #133670 run 46345693829.1: 1s  Tphases=pr=0 refs=1 decide=1 lint=1 end=1exit 0 REJECTED
+without a comment
+03:22:14 #133688 run 46345665539.1: 2s  Tphases=pr=0 refs=1 decide=1 lint=1 end=2exit 0 
